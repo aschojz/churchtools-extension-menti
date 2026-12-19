@@ -1,0 +1,41 @@
+{
+  "name": "extension-menti",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "vue-tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview",
+    "test": "vitest run tests/unit",
+    "test:e2e": "playwright test",
+    "deploy": "npm run build && node scripts/package.js"
+  },
+  "dependencies": {
+    "@churchtools/churchtools-client": "1.7.3",
+    "@iconify-json/lucide": "1.2.142",
+    "@nuxt/ui": "4.11.3",
+    "@tanstack/charts": "1.5.1",
+    "@tanstack/vue-query": "5.104.1",
+    "qrcode": "1.5.4",
+    "vue": "3.5.43",
+    "vue-router": "5.4.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "^24.3.0",
+    "@types/qrcode": "1.5.6",
+    "@vitejs/plugin-vue": "6.0.10",
+    "postcss": "8.5.29",
+    "postcss-selector-parser": "7.1.6",
+    "prettier": "3.9.10",
+    "tailwindcss": "4.3.3",
+    "typescript": "6.0.3",
+    "vite": "8.3.4",
+    "vitest": "5.0.3",
+    "vue-tsc": "3.3.13"
+  }
+}
